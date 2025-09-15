@@ -1,0 +1,14 @@
+C:\Users\Evgenyi Konoplin\Desktop\DEV\CrossesAndCircles\CrossesAndCircles.Cli\bin\Debug\net8.0\CrossesAndCircles.Cli.exe
+C:\Users\Evgenyi Konoplin\Desktop\DEV\CrossesAndCircles\CrossesAndCircles.Cli\bin\Debug\net8.0\CrossesAndCircles.Cli.deps.json
+C:\Users\Evgenyi Konoplin\Desktop\DEV\CrossesAndCircles\CrossesAndCircles.Cli\bin\Debug\net8.0\CrossesAndCircles.Cli.runtimeconfig.json
+C:\Users\Evgenyi Konoplin\Desktop\DEV\CrossesAndCircles\CrossesAndCircles.Cli\bin\Debug\net8.0\CrossesAndCircles.Cli.dll
+C:\Users\Evgenyi Konoplin\Desktop\DEV\CrossesAndCircles\CrossesAndCircles.Cli\bin\Debug\net8.0\CrossesAndCircles.Cli.pdb
+C:\Users\Evgenyi Konoplin\Desktop\DEV\CrossesAndCircles\CrossesAndCircles.Cli\obj\Debug\net8.0\CrossesAndCircles.Cli.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Evgenyi Konoplin\Desktop\DEV\CrossesAndCircles\CrossesAndCircles.Cli\obj\Debug\net8.0\CrossesAndCircles.Cli.AssemblyInfoInputs.cache
+C:\Users\Evgenyi Konoplin\Desktop\DEV\CrossesAndCircles\CrossesAndCircles.Cli\obj\Debug\net8.0\CrossesAndCircles.Cli.AssemblyInfo.cs
+C:\Users\Evgenyi Konoplin\Desktop\DEV\CrossesAndCircles\CrossesAndCircles.Cli\obj\Debug\net8.0\CrossesAndCircles.Cli.csproj.CoreCompileInputs.cache
+C:\Users\Evgenyi Konoplin\Desktop\DEV\CrossesAndCircles\CrossesAndCircles.Cli\obj\Debug\net8.0\CrossesAndCircles.Cli.dll
+C:\Users\Evgenyi Konoplin\Desktop\DEV\CrossesAndCircles\CrossesAndCircles.Cli\obj\Debug\net8.0\refint\CrossesAndCircles.Cli.dll
+C:\Users\Evgenyi Konoplin\Desktop\DEV\CrossesAndCircles\CrossesAndCircles.Cli\obj\Debug\net8.0\CrossesAndCircles.Cli.pdb
+C:\Users\Evgenyi Konoplin\Desktop\DEV\CrossesAndCircles\CrossesAndCircles.Cli\obj\Debug\net8.0\CrossesAndCircles.Cli.genruntimeconfig.cache
+C:\Users\Evgenyi Konoplin\Desktop\DEV\CrossesAndCircles\CrossesAndCircles.Cli\obj\Debug\net8.0\ref\CrossesAndCircles.Cli.dll
