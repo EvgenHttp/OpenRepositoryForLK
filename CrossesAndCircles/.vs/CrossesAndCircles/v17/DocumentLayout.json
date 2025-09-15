@@ -1,13 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Evgenyi Konoplin\\Desktop\\DEV\\OpenRepository\\CrossesAndCircles\\",
+  "WorkspaceRootPath": "C:\\Users\\Evgenyi Konoplin\\Desktop\\DEV\\CrossesAndCircles\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{19890D54-1712-499B-8C63-50A530F96544}|CrossesAndCircles.Cli\\CrossesAndCircles.Cli.csproj|c:\\users\\evgenyi konoplin\\desktop\\dev\\openrepository\\crossesandcircles\\crossesandcircles.cli\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{19890D54-1712-499B-8C63-50A530F96544}|CrossesAndCircles.Cli\\CrossesAndCircles.Cli.csproj|c:\\users\\evgenyi konoplin\\desktop\\dev\\crossesandcircles\\crossesandcircles.cli\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{19890D54-1712-499B-8C63-50A530F96544}|CrossesAndCircles.Cli\\CrossesAndCircles.Cli.csproj|solutionrelative:crossesandcircles.cli\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{19890D54-1712-499B-8C63-50A530F96544}|CrossesAndCircles.Cli\\CrossesAndCircles.Cli.csproj|c:\\users\\evgenyi konoplin\\desktop\\dev\\openrepository\\crossesandcircles\\crossesandcircles.cli\\forrember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{19890D54-1712-499B-8C63-50A530F96544}|CrossesAndCircles.Cli\\CrossesAndCircles.Cli.csproj|c:\\users\\evgenyi konoplin\\desktop\\dev\\crossesandcircles\\crossesandcircles.cli\\forrember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{19890D54-1712-499B-8C63-50A530F96544}|CrossesAndCircles.Cli\\CrossesAndCircles.Cli.csproj|solutionrelative:crossesandcircles.cli\\forrember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -24,9 +24,9 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "ForRember.cs",
-              "DocumentMoniker": "C:\\Users\\Evgenyi Konoplin\\Desktop\\DEV\\OpenRepository\\CrossesAndCircles\\CrossesAndCircles.Cli\\ForRember.cs",
+              "DocumentMoniker": "C:\\Users\\Evgenyi Konoplin\\Desktop\\DEV\\CrossesAndCircles\\CrossesAndCircles.Cli\\ForRember.cs",
               "RelativeDocumentMoniker": "CrossesAndCircles.Cli\\ForRember.cs",
-              "ToolTip": "C:\\Users\\Evgenyi Konoplin\\Desktop\\DEV\\OpenRepository\\CrossesAndCircles\\CrossesAndCircles.Cli\\ForRember.cs",
+              "ToolTip": "C:\\Users\\Evgenyi Konoplin\\Desktop\\DEV\\CrossesAndCircles\\CrossesAndCircles.Cli\\ForRember.cs",
               "RelativeToolTip": "CrossesAndCircles.Cli\\ForRember.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -36,11 +36,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Evgenyi Konoplin\\Desktop\\DEV\\OpenRepository\\CrossesAndCircles\\CrossesAndCircles.Cli\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\Evgenyi Konoplin\\Desktop\\DEV\\CrossesAndCircles\\CrossesAndCircles.Cli\\Program.cs",
               "RelativeDocumentMoniker": "CrossesAndCircles.Cli\\Program.cs",
-              "ToolTip": "C:\\Users\\Evgenyi Konoplin\\Desktop\\DEV\\OpenRepository\\CrossesAndCircles\\CrossesAndCircles.Cli\\Program.cs",
+              "ToolTip": "C:\\Users\\Evgenyi Konoplin\\Desktop\\DEV\\CrossesAndCircles\\CrossesAndCircles.Cli\\Program.cs",
               "RelativeToolTip": "CrossesAndCircles.Cli\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwIYAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-14T12:08:26.221Z",
               "EditorCaption": ""
